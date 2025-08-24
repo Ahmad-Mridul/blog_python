@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: cornflowerblue;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.navbar button{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 25px;
+    color: cornflowerblue;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.5s;
+}
+.navbar button:hover{
+    background-color: rgb(78, 115, 235);
+    color: white;
+}
+
+.blog{
+    width: 75%;
+    margin: auto;
+    margin-top: 20px;
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 20px;
+    border-radius: 10px;
+}
+.blog-body{
+    text-align: justify;
+}

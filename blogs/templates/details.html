@@ -1,0 +1,13 @@
+{% extends "master.html" %}
+{% load static %}
+{% block title %}MyBlogs | Blog: {{blog.pk}}{% endblock  %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'details.css' %}">
+{% endblock  %}
+{% block content %}
+    <div class="details-body">
+        <h2>{{blog.title}}</h2>
+        <p><span class='created'>Posted on: </span>{{blog.created_at}}</p>
+        <p class='blog-body'>{{blog.body}}</p>
+    </div>
+{% endblock  %}
