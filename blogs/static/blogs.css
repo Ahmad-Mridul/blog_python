@@ -1,0 +1,24 @@
+.blogs-body{
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    cursor: pointer;
+}
+.blogs-body a{
+    text-decoration: none;
+}
+.card:hover{
+    background-color: cornflowerblue;
+    color: white;
+}
+.card{
+    /* width: 350px; */
+    box-shadow: 0 4px 10px 0 #212121;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: all 0.5s;
+}

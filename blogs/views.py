@@ -9,6 +9,14 @@ def index(request):
     return render(request,'index.html',context)
 
 
+def blogs(request):
+    blogs = Blog.objects.all()
+    context = {
+        'blogs':blogs
+    }
+    return render(request,'blogs.html',context)
+
+
 def details(request,pk):
     blog = Blog.objects.get(id=pk)
     context = {

@@ -1,0 +1,21 @@
+{% extends "master.html" %}
+{% load static %}
+{% block title %}MyBlogs | Blogs{% endblock  %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'blogs.css' %}">
+{% endblock  %}
+{% block content %}
+
+<div class="blogs-body">
+    {% for blog in blogs reversed %}
+        <a href="{% url "details" blog.pk %}">
+            <div class="card">
+            <h2>{{blog.title}}</h2>
+            <p><span>Posted on: </span>{{blog.created_at}}</p>
+            <p>{{blog.body|truncatewords:15}}</p>
+        </div>
+        </a>
+    {% endfor %}
+</div>
+
+{% endblock  %}
